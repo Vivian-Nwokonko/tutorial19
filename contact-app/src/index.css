@@ -1,0 +1,46 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* styling for slider.js on hero section */
+.swiper {
+    width: 100%;
+    height: 100%;
+  }
+  
+  .swiper-slide {
+    text-align: center;
+    height: 100vh;
+  
+    /* Center slide text vertically */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+  
+  .swiper-slide img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+  
+
+
+
+/* trying out 3d styling */
+  .original {
+    width: 100px;
+    height: 100px;
+    margin: 50px;
+    border: 1px solid black;
+    perspective: 800px;
+    
+}
+
+.threed {
+    width: 100px;
+    height: 100px;
+    background-color: orange;
+    transform: scale3d(1, 2, 5) rotateX(45deg);
+}
